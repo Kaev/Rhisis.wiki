@@ -1,0 +1,1 @@
+This guide will help you to set up a Rhisis server instance on a Windows environment. We will first see how to install the dependencies and then we will install and configure a Rhisis instance.
