@@ -2,6 +2,10 @@
 ## Overview
 [ActMsgPacket](ActMsgPacket)
 
+[AddTaskbarAppletPacket](AddTaskbarAppletPacket)
+
+[AddTaskbarItemPacket](AddTaskbarItemPacket)
+
 [AwakeningPacket](AwakeningPacket)
 
 [BlessednessCancelPacket](BlessednessCancelPacket)
@@ -10,13 +14,21 @@
 
 [BuyItemPacket](BuyItemPacket)
 
+[ChangeBankPasswordPacket](ChangeBankPasswordPacket)
+
 [ChangeFacePacket](ChangeFacePacket)
 
 [ChangeJobPacket](ChangeJobPacket)
 
 [ChatPacket](ChatPacket)
 
+[CloseBankWindowPacket](CloseBankWindowPacket)
+
+[CloseGuildBankWindow](CloseGuildBankWindow)
+
 [CloseShopWindowPacket](CloseShopWindowPacket)
+
+[ConfirmBankPacket](ConfirmBankPacket)
 
 [CorrReqPacket](CorrReqPacket)
 
@@ -30,6 +42,12 @@
 
 [DropItemPacket](DropItemPacket)
 
+[DuelNoPacket](DuelNoPacket)
+
+[DuelRequestPacket](DuelRequestPacket)
+
+[DuelYesPacket](DuelYesPacket)
+
 [EquipItemPacket](EquipItemPacket)
 
 [ErrorPacket](ErrorPacket)
@@ -42,9 +60,25 @@
 
 [GetClockPacket](GetClockPacket)
 
+[GetGoldBankPacket](GetGoldBankPacket)
+
+[GetItemBankPacket](GetItemBankPacket)
+
+[GetItemGuildBankPacket](GetItemGuildBankPacket)
+
+[GetItemGuildCombatPacket](GetItemGuildCombatPacket)
+
+[GetPenyaGuildGuildCombatPacket](GetPenyaGuildGuildCombatPacket)
+
+[GetPenyaPlayerGuildCombatPacket](GetPenyaPlayerGuildCombatPacket)
+
 [IncJobLevelPacket](IncJobLevelPacket)
 
 [IncStatLevelPacket](IncStatLevelPacket)
+
+[InGuildCombatPacket](InGuildCombatPacket)
+
+[JoinGuildCombatPacket](JoinGuildCombatPacket)
 
 [JoinPacket](JoinPacket)
 
@@ -66,7 +100,39 @@
 
 [MoverFocusPacket](MoverFocusPacket)
 
+[OpenBankWindowPacket](OpenBankWindowPacket)
+
+[OpenGuildBankWindow](OpenGuildBankWindow)
+
 [OpenShopWindowPacket](OpenShopWindowPacket)
+
+[OutGuildCombatPacket](OutGuildCombatPacket)
+
+[PartyAddMemberPacket](PartyAddMemberPacket)
+
+[PartyChangeExperienceModePacket](PartyChangeExperienceModePacket)
+
+[PartyChangeItemModePacket](PartyChangeItemModePacket)
+
+[PartyChangeLeaderPacket](PartyChangeLeaderPacket)
+
+[PartyChangeNamePacket](PartyChangeNamePacket)
+
+[PartyChangeTroupPacket](PartyChangeTroupPacket)
+
+[PartyDuelNoPacket](PartyDuelNoPacket)
+
+[PartyDuelRequestPacket](PartyDuelRequestPacket)
+
+[PartyDuelYesPacket](PartyDuelYesPacket)
+
+[PartyMemberRequestCancelPacket](PartyMemberRequestCancelPacket)
+
+[PartyMemberRequestPacket](PartyMemberRequestPacket)
+
+[PartyRemoveMemberPacket](PartyRemoveMemberPacket)
+
+[PartySkillUsePacket](PartySkillUsePacket)
 
 [PlayerAnglePacket](PlayerAnglePacket)
 
@@ -80,15 +146,43 @@
 
 [PlayerMovedPacket](PlayerMovedPacket)
 
+[PlayerPointGuildCombatPacket](PlayerPointGuildCombatPacket)
+
+[PutGoldBankPacket](PutGoldBankPacket)
+
+[PutGoldBankToBankPacket](PutGoldBankToBankPacket)
+
+[PutItemBankPacket](PutItemBankPacket)
+
+[PutItemBankToBankPacket](PutItemBankToBankPacket)
+
+[PutItemGuildBankPacket](PutItemGuildBankPacket)
+
+[QueryGetMailGoldPacket](QueryGetMailGoldPacket)
+
+[QueryGetMailItemPacket](QueryGetMailItemPacket)
+
 [QueryPlayerData2Packet](QueryPlayerData2Packet)
 
 [QueryPlayerDataPacket](QueryPlayerDataPacket)
 
+[QueryPostMailPacket](QueryPostMailPacket)
+
+[QueryRemoveMailPacket](QueryRemoveMailPacket)
+
 [RangeAttackPacket](RangeAttackPacket)
+
+[ReadMailPacket](ReadMailPacket)
 
 [RemoveInventoryItemPacket](RemoveInventoryItemPacket)
 
 [RemoveItemLevelDownPacket](RemoveItemLevelDownPacket)
+
+[RemoveTaskbarAppletPacket](RemoveTaskbarAppletPacket)
+
+[RemoveTaskbarItemPacket](RemoveTaskbarItemPacket)
+
+[RequestStatusPacket](RequestStatusPacket)
 
 [ScriptAddExperiencePacket](ScriptAddExperiencePacket)
 
@@ -101,6 +195,10 @@
 [ScriptRemoveAllItemPacket](ScriptRemoveAllItemPacket)
 
 [ScriptRemoveQuestPacket](ScriptRemoveQuestPacket)
+
+[SelectMapGuildCombatPacket](SelectMapGuildCombatPacket)
+
+[SelectPlayerGuildCombatPacket](SelectPlayerGuildCombatPacket)
 
 [SellItemPacket](SellItemPacket)
 
@@ -120,11 +218,13 @@
 
 [TagPacket](TagPacket)
 
+[TaskbarSkillPacket](TaskbarSkillPacket)
+
+[TeleGuildCombatPacket](TeleGuildCombatPacket)
+
 [TeleSkillPacket](TeleSkillPacket)
 
 [TextType](TextType)
-
-[UseSkillPacket](UseSkillPacket)
 
 [TradeCancelPacket](TradeCancelPacket)
 
@@ -136,105 +236,5 @@
 
 [TradeRequestPacket](TradeRequestPacket)
 
-[AddTaskbarAppletPacket](AddTaskbarAppletPacket)
-
-[AddTaskbarItemPacket](AddTaskbarItemPacket)
-
-[RemoveTaskbarAppletPacket](RemoveTaskbarAppletPacket)
-
-[RemoveTaskbarItemPacket](RemoveTaskbarItemPacket)
-
-[TaskbarSkillPacket](TaskbarSkillPacket)
-
-[PartyChangeLeaderPacket](PartyChangeLeaderPacket)
-
-[PartyChangeNamePacket](PartyChangeNamePacket)
-
-[PartyAddMemberPacket](PartyAddMemberPacket)
-
-[PartyChangeExperienceModePacket](PartyChangeExperienceModePacket)
-
-[PartyChangeItemModePacket](PartyChangeItemModePacket)
-
-[PartyChangeTroupPacket](PartyChangeTroupPacket)
-
-[PartyMemberRequestCancelPacket](PartyMemberRequestCancelPacket)
-
-[PartyMemberRequestPacket](PartyMemberRequestPacket)
-
-[PartyRemoveMemberPacket](PartyRemoveMemberPacket)
-
-[PartySkillUsePacket](PartySkillUsePacket)
-
-[QueryGetMailGoldPacket](QueryGetMailGoldPacket)
-
-[QueryGetMailItemPacket](QueryGetMailItemPacket)
-
-[QueryPostMailPacket](QueryPostMailPacket)
-
-[QueryRemoveMailPacket](QueryRemoveMailPacket)
-
-[ReadMailPacket](ReadMailPacket)
-
-[GetItemGuildCombatPacket](GetItemGuildCombatPacket)
-
-[GetPenyaGuildGuildCombatPacket](GetPenyaGuildGuildCombatPacket)
-
-[GetPenyaPlayerGuildCombatPacket](GetPenyaPlayerGuildCombatPacket)
-
-[InGuildCombatPacket](InGuildCombatPacket)
-
-[JoinGuildCombatPacket](JoinGuildCombatPacket)
-
-[OutGuildCombatPacket](OutGuildCombatPacket)
-
-[PlayerPointGuildCombatPacket](PlayerPointGuildCombatPacket)
-
-[RequestStatusPacket](RequestStatusPacket)
-
-[SelectMapGuildCombatPacket](SelectMapGuildCombatPacket)
-
-[SelectPlayerGuildCombatPacket](SelectPlayerGuildCombatPacket)
-
-[TeleGuildCombatPacket](TeleGuildCombatPacket)
-
-[DuelNoPacket](DuelNoPacket)
-
-[DuelRequestPacket](DuelRequestPacket)
-
-[DuelYesPacket](DuelYesPacket)
-
-[PartyDuelNoPacket](PartyDuelNoPacket)
-
-[PartyDuelRequestPacket](PartyDuelRequestPacket)
-
-[PartyDuelYesPacket](PartyDuelYesPacket)
-
-[ChangeBankPasswordPacket](ChangeBankPasswordPacket)
-
-[CloseBankWindowPacket](CloseBankWindowPacket)
-
-[CloseGuildBankWindow](CloseGuildBankWindow)
-
-[ConfirmBankPacket](ConfirmBankPacket)
-
-[GetGoldBankPacket](GetGoldBankPacket)
-
-[GetItemBankPacket](GetItemBankPacket)
-
-[GetItemGuildBankPacket](GetItemGuildBankPacket)
-
-[OpenBankWindowPacket](OpenBankWindowPacket)
-
-[OpenGuildBankWindow](OpenGuildBankWindow)
-
-[PutGoldBankPacket](PutGoldBankPacket)
-
-[PutGoldBankToBankPacket](PutGoldBankToBankPacket)
-
-[PutItemBankPacket](PutItemBankPacket)
-
-[PutItemBankToBankPacket](PutItemBankToBankPacket)
-
-[PutItemGuildBankPacket](PutItemGuildBankPacket)
+[UseSkillPacket](UseSkillPacket)
 
