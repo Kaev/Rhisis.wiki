@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [OpenBankWindowPacket](OpenBankWindowPacket)
+[Packets](Packets) / [World](World) / [OpenBankWindowPacket](OpenBankWindowPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

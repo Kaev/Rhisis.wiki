@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [MagicAttackPacket](MagicAttackPacket)
+[Packets](Packets) / [World](World) / [MagicAttackPacket](MagicAttackPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

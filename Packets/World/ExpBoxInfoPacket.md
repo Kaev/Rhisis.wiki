@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [ExpBoxInfoPacket](ExpBoxInfoPacket)
+[Packets](Packets) / [World](World) / [ExpBoxInfoPacket](ExpBoxInfoPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [CorrReqPacket](CorrReqPacket)
+[Packets](Packets) / [World](World) / [CorrReqPacket](CorrReqPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [PlayerBehavior2Packet](PlayerBehavior2Packet)
+[Packets](Packets) / [World](World) / [PlayerBehavior2Packet](PlayerBehavior2Packet)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

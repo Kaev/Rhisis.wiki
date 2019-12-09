@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [QueryGetMailGoldPacket](QueryGetMailGoldPacket)
+[Packets](Packets) / [World](World) / [QueryGetMailGoldPacket](QueryGetMailGoldPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

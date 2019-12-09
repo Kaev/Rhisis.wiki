@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [TeleGuildCombatPacket](TeleGuildCombatPacket)
+[Packets](Packets) / [World](World) / [TeleGuildCombatPacket](TeleGuildCombatPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

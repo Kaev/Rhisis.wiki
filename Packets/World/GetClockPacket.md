@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [GetClockPacket](GetClockPacket)
+[Packets](Packets) / [World](World) / [GetClockPacket](GetClockPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

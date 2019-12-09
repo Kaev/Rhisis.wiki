@@ -1,4 +1,4 @@
-[Packets[(Packets) / [Login](Login) / [CertifyPacket](CertifyPacket)
+[Packets](Packets) / [Login](Login) / [CertifyPacket](CertifyPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

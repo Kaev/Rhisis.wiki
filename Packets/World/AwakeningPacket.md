@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [AwakeningPacket](AwakeningPacket)
+[Packets](Packets) / [World](World) / [AwakeningPacket](AwakeningPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [ExperiencePacket](ExperiencePacket)
+[Packets](Packets) / [World](World) / [ExperiencePacket](ExperiencePacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

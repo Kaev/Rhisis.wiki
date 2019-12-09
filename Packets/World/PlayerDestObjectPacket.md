@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [PlayerDestObjectPacket](PlayerDestObjectPacket)
+[Packets](Packets) / [World](World) / [PlayerDestObjectPacket](PlayerDestObjectPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

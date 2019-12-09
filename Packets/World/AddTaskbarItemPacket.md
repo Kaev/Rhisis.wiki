@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [AddTaskbarItemPacket](AddTaskbarItemPacket)
+[Packets](Packets) / [World](World) / [AddTaskbarItemPacket](AddTaskbarItemPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

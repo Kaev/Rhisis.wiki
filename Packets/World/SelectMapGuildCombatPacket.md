@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [SelectMapGuildCombatPacket](SelectMapGuildCombatPacket)
+[Packets](Packets) / [World](World) / [SelectMapGuildCombatPacket](SelectMapGuildCombatPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

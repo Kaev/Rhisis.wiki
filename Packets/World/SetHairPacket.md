@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [SetHairPacket](SetHairPacket)
+[Packets](Packets) / [World](World) / [SetHairPacket](SetHairPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

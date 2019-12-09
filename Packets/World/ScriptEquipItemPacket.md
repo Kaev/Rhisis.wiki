@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [ScriptEquipItemPacket](ScriptEquipItemPacket)
+[Packets](Packets) / [World](World) / [ScriptEquipItemPacket](ScriptEquipItemPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

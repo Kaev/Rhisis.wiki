@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [BuyItemPacket](BuyItemPacket)
+[Packets](Packets) / [World](World) / [BuyItemPacket](BuyItemPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

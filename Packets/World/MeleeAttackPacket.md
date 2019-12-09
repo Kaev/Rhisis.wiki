@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [MeleeAttackPacket](MeleeAttackPacket)
+[Packets](Packets) / [World](World) / [MeleeAttackPacket](MeleeAttackPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

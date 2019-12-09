@@ -1,4 +1,4 @@
-[Packets[(Packets) / [Cluster](Cluster) / [PreJoinPacket](PreJoinPacket)
+[Packets](Packets) / [Cluster](Cluster) / [PreJoinPacket](PreJoinPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

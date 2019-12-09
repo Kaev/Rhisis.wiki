@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [PartyChangeLeaderPacket](PartyChangeLeaderPacket)
+[Packets](Packets) / [World](World) / [PartyChangeLeaderPacket](PartyChangeLeaderPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

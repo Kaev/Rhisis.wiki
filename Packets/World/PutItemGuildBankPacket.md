@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [PutItemGuildBankPacket](PutItemGuildBankPacket)
+[Packets](Packets) / [World](World) / [PutItemGuildBankPacket](PutItemGuildBankPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

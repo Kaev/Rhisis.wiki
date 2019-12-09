@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [QueryRemoveMailPacket](QueryRemoveMailPacket)
+[Packets](Packets) / [World](World) / [QueryRemoveMailPacket](QueryRemoveMailPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

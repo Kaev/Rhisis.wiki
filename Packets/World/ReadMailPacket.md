@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [ReadMailPacket](ReadMailPacket)
+[Packets](Packets) / [World](World) / [ReadMailPacket](ReadMailPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

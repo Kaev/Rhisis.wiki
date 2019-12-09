@@ -1,4 +1,4 @@
-[Packets[(Packets) / [Login](Login) / [CloseConnectionPacket](CloseConnectionPacket)
+[Packets](Packets) / [Login](Login) / [CloseConnectionPacket](CloseConnectionPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

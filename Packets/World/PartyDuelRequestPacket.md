@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [PartyDuelRequestPacket](PartyDuelRequestPacket)
+[Packets](Packets) / [World](World) / [PartyDuelRequestPacket](PartyDuelRequestPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

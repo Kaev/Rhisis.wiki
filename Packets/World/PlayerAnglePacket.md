@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [PlayerAnglePacket](PlayerAnglePacket)
+[Packets](Packets) / [World](World) / [PlayerAnglePacket](PlayerAnglePacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

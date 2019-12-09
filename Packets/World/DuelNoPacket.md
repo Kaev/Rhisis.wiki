@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [DuelNoPacket](DuelNoPacket)
+[Packets](Packets) / [World](World) / [DuelNoPacket](DuelNoPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

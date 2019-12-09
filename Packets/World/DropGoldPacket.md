@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [DropGoldPacket](DropGoldPacket)
+[Packets](Packets) / [World](World) / [DropGoldPacket](DropGoldPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

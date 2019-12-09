@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [QueryPlayerData2Packet](QueryPlayerData2Packet)
+[Packets](Packets) / [World](World) / [QueryPlayerData2Packet](QueryPlayerData2Packet)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

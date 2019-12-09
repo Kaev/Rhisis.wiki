@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [CloseShopWindowPacket](CloseShopWindowPacket)
+[Packets](Packets) / [World](World) / [CloseShopWindowPacket](CloseShopWindowPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

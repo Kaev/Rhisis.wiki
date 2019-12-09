@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [ChangeFacePacket](ChangeFacePacket)
+[Packets](Packets) / [World](World) / [ChangeFacePacket](ChangeFacePacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

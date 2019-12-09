@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [TeleSkillPacket](TeleSkillPacket)
+[Packets](Packets) / [World](World) / [TeleSkillPacket](TeleSkillPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

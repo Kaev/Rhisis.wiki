@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [SfxIdPacket](SfxIdPacket)
+[Packets](Packets) / [World](World) / [SfxIdPacket](SfxIdPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

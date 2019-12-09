@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [MoverFocusPacket](MoverFocusPacket)
+[Packets](Packets) / [World](World) / [MoverFocusPacket](MoverFocusPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

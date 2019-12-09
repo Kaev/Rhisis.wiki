@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [TradePutPacket](TradePutPacket)
+[Packets](Packets) / [World](World) / [TradePutPacket](TradePutPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

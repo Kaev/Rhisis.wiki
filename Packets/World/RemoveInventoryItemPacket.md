@@ -1,4 +1,4 @@
-[Packets[(Packets) / [World](World) / [RemoveInventoryItemPacket](RemoveInventoryItemPacket)
+[Packets](Packets) / [World](World) / [RemoveInventoryItemPacket](RemoveInventoryItemPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---
