@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[ChangeBankPasswordPacket|ChangeBankPasswordPacket]]
+[Packets[(Packets) / [World](World) / [ChangeBankPasswordPacket](ChangeBankPasswordPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

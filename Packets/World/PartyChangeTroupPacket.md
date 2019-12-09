@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[PartyChangeTroupPacket|PartyChangeTroupPacket]]
+[Packets[(Packets) / [World](World) / [PartyChangeTroupPacket](PartyChangeTroupPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

@@ -1,240 +1,240 @@
-[[Packets|Packets]] / [[World|World]] 
+[Packets](Packets) / [World](World)
 ## Overview
-[[ActMsgPacket|ActMsgPacket]]
+[ActMsgPacket](ActMsgPacket)
 
-[[AwakeningPacket|AwakeningPacket]]
+[AwakeningPacket](AwakeningPacket)
 
-[[BlessednessCancelPacket|BlessednessCancelPacket]]
+[BlessednessCancelPacket](BlessednessCancelPacket)
 
-[[BuyChipItemPacket|BuyChipItemPacket]]
+[BuyChipItemPacket](BuyChipItemPacket)
 
-[[BuyItemPacket|BuyItemPacket]]
+[BuyItemPacket](BuyItemPacket)
 
-[[ChangeFacePacket|ChangeFacePacket]]
+[ChangeFacePacket](ChangeFacePacket)
 
-[[ChangeJobPacket|ChangeJobPacket]]
+[ChangeJobPacket](ChangeJobPacket)
 
-[[ChatPacket|ChatPacket]]
+[ChatPacket](ChatPacket)
 
-[[CloseShopWindowPacket|CloseShopWindowPacket]]
+[CloseShopWindowPacket](CloseShopWindowPacket)
 
-[[CorrReqPacket|CorrReqPacket]]
+[CorrReqPacket](CorrReqPacket)
 
-[[DialogPacket|DialogPacket]]
+[DialogPacket](DialogPacket)
 
-[[DoUseItemPacket|DoUseItemPacket]]
+[DoUseItemPacket](DoUseItemPacket)
 
-[[DoUseItemTargetPacket|DoUseItemTargetPacket]]
+[DoUseItemTargetPacket](DoUseItemTargetPacket)
 
-[[DropGoldPacket|DropGoldPacket]]
+[DropGoldPacket](DropGoldPacket)
 
-[[DropItemPacket|DropItemPacket]]
+[DropItemPacket](DropItemPacket)
 
-[[EquipItemPacket|EquipItemPacket]]
+[EquipItemPacket](EquipItemPacket)
 
-[[ErrorPacket|ErrorPacket]]
+[ErrorPacket](ErrorPacket)
 
-[[ExpBoxInfoPacket|ExpBoxInfoPacket]]
+[ExpBoxInfoPacket](ExpBoxInfoPacket)
 
-[[ExperiencePacket|ExperiencePacket]]
+[ExperiencePacket](ExperiencePacket)
 
-[[FocusObjectPacket|FocusObjectPacket]]
+[FocusObjectPacket](FocusObjectPacket)
 
-[[GetClockPacket|GetClockPacket]]
+[GetClockPacket](GetClockPacket)
 
-[[IncJobLevelPacket|IncJobLevelPacket]]
+[IncJobLevelPacket](IncJobLevelPacket)
 
-[[IncStatLevelPacket|IncStatLevelPacket]]
+[IncStatLevelPacket](IncStatLevelPacket)
 
-[[JoinPacket|JoinPacket]]
+[JoinPacket](JoinPacket)
 
-[[KeepAlivePacket|KeepAlivePacket]]
+[KeepAlivePacket](KeepAlivePacket)
 
-[[LocalPosFromIAPacket|LocalPosFromIAPacket]]
+[LocalPosFromIAPacket](LocalPosFromIAPacket)
 
-[[MagicAttackPacket|MagicAttackPacket]]
+[MagicAttackPacket](MagicAttackPacket)
 
-[[MeleeAttack2Packet|MeleeAttack2Packet]]
+[MeleeAttack2Packet](MeleeAttack2Packet)
 
-[[MeleeAttackPacket|MeleeAttackPacket]]
+[MeleeAttackPacket](MeleeAttackPacket)
 
-[[ModifyStatusPacket|ModifyStatusPacket]]
+[ModifyStatusPacket](ModifyStatusPacket)
 
-[[MoveBankItemPacket|MoveBankItemPacket]]
+[MoveBankItemPacket](MoveBankItemPacket)
 
-[[MoveItemPacket|MoveItemPacket]]
+[MoveItemPacket](MoveItemPacket)
 
-[[MoverFocusPacket|MoverFocusPacket]]
+[MoverFocusPacket](MoverFocusPacket)
 
-[[OpenShopWindowPacket|OpenShopWindowPacket]]
+[OpenShopWindowPacket](OpenShopWindowPacket)
 
-[[PlayerAnglePacket|PlayerAnglePacket]]
+[PlayerAnglePacket](PlayerAnglePacket)
 
-[[PlayerBehavior2Packet|PlayerBehavior2Packet]]
+[PlayerBehavior2Packet](PlayerBehavior2Packet)
 
-[[PlayerBehaviorPacket|PlayerBehaviorPacket]]
+[PlayerBehaviorPacket](PlayerBehaviorPacket)
 
-[[PlayerDestObjectPacket|PlayerDestObjectPacket]]
+[PlayerDestObjectPacket](PlayerDestObjectPacket)
 
-[[PlayerMoved2Packet|PlayerMoved2Packet]]
+[PlayerMoved2Packet](PlayerMoved2Packet)
 
-[[PlayerMovedPacket|PlayerMovedPacket]]
+[PlayerMovedPacket](PlayerMovedPacket)
 
-[[QueryPlayerData2Packet|QueryPlayerData2Packet]]
+[QueryPlayerData2Packet](QueryPlayerData2Packet)
 
-[[QueryPlayerDataPacket|QueryPlayerDataPacket]]
+[QueryPlayerDataPacket](QueryPlayerDataPacket)
 
-[[RangeAttackPacket|RangeAttackPacket]]
+[RangeAttackPacket](RangeAttackPacket)
 
-[[RemoveInventoryItemPacket|RemoveInventoryItemPacket]]
+[RemoveInventoryItemPacket](RemoveInventoryItemPacket)
 
-[[RemoveItemLevelDownPacket|RemoveItemLevelDownPacket]]
+[RemoveItemLevelDownPacket](RemoveItemLevelDownPacket)
 
-[[ScriptAddExperiencePacket|ScriptAddExperiencePacket]]
+[ScriptAddExperiencePacket](ScriptAddExperiencePacket)
 
-[[ScriptAddGoldPacket|ScriptAddGoldPacket]]
+[ScriptAddGoldPacket](ScriptAddGoldPacket)
 
-[[ScriptCreateItemPacket|ScriptCreateItemPacket]]
+[ScriptCreateItemPacket](ScriptCreateItemPacket)
 
-[[ScriptEquipItemPacket|ScriptEquipItemPacket]]
+[ScriptEquipItemPacket](ScriptEquipItemPacket)
 
-[[ScriptRemoveAllItemPacket|ScriptRemoveAllItemPacket]]
+[ScriptRemoveAllItemPacket](ScriptRemoveAllItemPacket)
 
-[[ScriptRemoveQuestPacket|ScriptRemoveQuestPacket]]
+[ScriptRemoveQuestPacket](ScriptRemoveQuestPacket)
 
-[[SellItemPacket|SellItemPacket]]
+[SellItemPacket](SellItemPacket)
 
-[[SetDestPositionPacket|SetDestPositionPacket]]
+[SetDestPositionPacket](SetDestPositionPacket)
 
-[[SetHairPacket|SetHairPacket]]
+[SetHairPacket](SetHairPacket)
 
-[[SetQuestPacket|SetQuestPacket]]
+[SetQuestPacket](SetQuestPacket)
 
-[[SetTargetPacket|SetTargetPacket]]
+[SetTargetPacket](SetTargetPacket)
 
-[[SfxIdPacket|SfxIdPacket]]
+[SfxIdPacket](SfxIdPacket)
 
-[[ShipActMsgPacket|ShipActMsgPacket]]
+[ShipActMsgPacket](ShipActMsgPacket)
 
-[[StateModePacket|StateModePacket]]
+[StateModePacket](StateModePacket)
 
-[[TagPacket|TagPacket]]
+[TagPacket](TagPacket)
 
-[[TeleSkillPacket|TeleSkillPacket]]
+[TeleSkillPacket](TeleSkillPacket)
 
-[[TextType|TextType]]
+[TextType](TextType)
 
-[[UseSkillPacket|UseSkillPacket]]
+[UseSkillPacket](UseSkillPacket)
 
-[[TradeCancelPacket|TradeCancelPacket]]
+[TradeCancelPacket](TradeCancelPacket)
 
-[[TradePullPacket|TradePullPacket]]
+[TradePullPacket](TradePullPacket)
 
-[[TradePutGoldPacket|TradePutGoldPacket]]
+[TradePutGoldPacket](TradePutGoldPacket)
 
-[[TradePutPacket|TradePutPacket]]
+[TradePutPacket](TradePutPacket)
 
-[[TradeRequestPacket|TradeRequestPacket]]
+[TradeRequestPacket](TradeRequestPacket)
 
-[[AddTaskbarAppletPacket|AddTaskbarAppletPacket]]
+[AddTaskbarAppletPacket](AddTaskbarAppletPacket)
 
-[[AddTaskbarItemPacket|AddTaskbarItemPacket]]
+[AddTaskbarItemPacket](AddTaskbarItemPacket)
 
-[[RemoveTaskbarAppletPacket|RemoveTaskbarAppletPacket]]
+[RemoveTaskbarAppletPacket](RemoveTaskbarAppletPacket)
 
-[[RemoveTaskbarItemPacket|RemoveTaskbarItemPacket]]
+[RemoveTaskbarItemPacket](RemoveTaskbarItemPacket)
 
-[[TaskbarSkillPacket|TaskbarSkillPacket]]
+[TaskbarSkillPacket](TaskbarSkillPacket)
 
-[[PartyChangeLeaderPacket|PartyChangeLeaderPacket]]
+[PartyChangeLeaderPacket](PartyChangeLeaderPacket)
 
-[[PartyChangeNamePacket|PartyChangeNamePacket]]
+[PartyChangeNamePacket](PartyChangeNamePacket)
 
-[[PartyAddMemberPacket|PartyAddMemberPacket]]
+[PartyAddMemberPacket](PartyAddMemberPacket)
 
-[[PartyChangeExperienceModePacket|PartyChangeExperienceModePacket]]
+[PartyChangeExperienceModePacket](PartyChangeExperienceModePacket)
 
-[[PartyChangeItemModePacket|PartyChangeItemModePacket]]
+[PartyChangeItemModePacket](PartyChangeItemModePacket)
 
-[[PartyChangeTroupPacket|PartyChangeTroupPacket]]
+[PartyChangeTroupPacket](PartyChangeTroupPacket)
 
-[[PartyMemberRequestCancelPacket|PartyMemberRequestCancelPacket]]
+[PartyMemberRequestCancelPacket](PartyMemberRequestCancelPacket)
 
-[[PartyMemberRequestPacket|PartyMemberRequestPacket]]
+[PartyMemberRequestPacket](PartyMemberRequestPacket)
 
-[[PartyRemoveMemberPacket|PartyRemoveMemberPacket]]
+[PartyRemoveMemberPacket](PartyRemoveMemberPacket)
 
-[[PartySkillUsePacket|PartySkillUsePacket]]
+[PartySkillUsePacket](PartySkillUsePacket)
 
-[[QueryGetMailGoldPacket|QueryGetMailGoldPacket]]
+[QueryGetMailGoldPacket](QueryGetMailGoldPacket)
 
-[[QueryGetMailItemPacket|QueryGetMailItemPacket]]
+[QueryGetMailItemPacket](QueryGetMailItemPacket)
 
-[[QueryPostMailPacket|QueryPostMailPacket]]
+[QueryPostMailPacket](QueryPostMailPacket)
 
-[[QueryRemoveMailPacket|QueryRemoveMailPacket]]
+[QueryRemoveMailPacket](QueryRemoveMailPacket)
 
-[[ReadMailPacket|ReadMailPacket]]
+[ReadMailPacket](ReadMailPacket)
 
-[[GetItemGuildCombatPacket|GetItemGuildCombatPacket]]
+[GetItemGuildCombatPacket](GetItemGuildCombatPacket)
 
-[[GetPenyaGuildGuildCombatPacket|GetPenyaGuildGuildCombatPacket]]
+[GetPenyaGuildGuildCombatPacket](GetPenyaGuildGuildCombatPacket)
 
-[[GetPenyaPlayerGuildCombatPacket|GetPenyaPlayerGuildCombatPacket]]
+[GetPenyaPlayerGuildCombatPacket](GetPenyaPlayerGuildCombatPacket)
 
-[[InGuildCombatPacket|InGuildCombatPacket]]
+[InGuildCombatPacket](InGuildCombatPacket)
 
-[[JoinGuildCombatPacket|JoinGuildCombatPacket]]
+[JoinGuildCombatPacket](JoinGuildCombatPacket)
 
-[[OutGuildCombatPacket|OutGuildCombatPacket]]
+[OutGuildCombatPacket](OutGuildCombatPacket)
 
-[[PlayerPointGuildCombatPacket|PlayerPointGuildCombatPacket]]
+[PlayerPointGuildCombatPacket](PlayerPointGuildCombatPacket)
 
-[[RequestStatusPacket|RequestStatusPacket]]
+[RequestStatusPacket](RequestStatusPacket)
 
-[[SelectMapGuildCombatPacket|SelectMapGuildCombatPacket]]
+[SelectMapGuildCombatPacket](SelectMapGuildCombatPacket)
 
-[[SelectPlayerGuildCombatPacket|SelectPlayerGuildCombatPacket]]
+[SelectPlayerGuildCombatPacket](SelectPlayerGuildCombatPacket)
 
-[[TeleGuildCombatPacket|TeleGuildCombatPacket]]
+[TeleGuildCombatPacket](TeleGuildCombatPacket)
 
-[[DuelNoPacket|DuelNoPacket]]
+[DuelNoPacket](DuelNoPacket)
 
-[[DuelRequestPacket|DuelRequestPacket]]
+[DuelRequestPacket](DuelRequestPacket)
 
-[[DuelYesPacket|DuelYesPacket]]
+[DuelYesPacket](DuelYesPacket)
 
-[[PartyDuelNoPacket|PartyDuelNoPacket]]
+[PartyDuelNoPacket](PartyDuelNoPacket)
 
-[[PartyDuelRequestPacket|PartyDuelRequestPacket]]
+[PartyDuelRequestPacket](PartyDuelRequestPacket)
 
-[[PartyDuelYesPacket|PartyDuelYesPacket]]
+[PartyDuelYesPacket](PartyDuelYesPacket)
 
-[[ChangeBankPasswordPacket|ChangeBankPasswordPacket]]
+[ChangeBankPasswordPacket](ChangeBankPasswordPacket)
 
-[[CloseBankWindowPacket|CloseBankWindowPacket]]
+[CloseBankWindowPacket](CloseBankWindowPacket)
 
-[[CloseGuildBankWindow|CloseGuildBankWindow]]
+[CloseGuildBankWindow](CloseGuildBankWindow)
 
-[[ConfirmBankPacket|ConfirmBankPacket]]
+[ConfirmBankPacket](ConfirmBankPacket)
 
-[[GetGoldBankPacket|GetGoldBankPacket]]
+[GetGoldBankPacket](GetGoldBankPacket)
 
-[[GetItemBankPacket|GetItemBankPacket]]
+[GetItemBankPacket](GetItemBankPacket)
 
-[[GetItemGuildBankPacket|GetItemGuildBankPacket]]
+[GetItemGuildBankPacket](GetItemGuildBankPacket)
 
-[[OpenBankWindowPacket|OpenBankWindowPacket]]
+[OpenBankWindowPacket](OpenBankWindowPacket)
 
-[[OpenGuildBankWindow|OpenGuildBankWindow]]
+[OpenGuildBankWindow](OpenGuildBankWindow)
 
-[[PutGoldBankPacket|PutGoldBankPacket]]
+[PutGoldBankPacket](PutGoldBankPacket)
 
-[[PutGoldBankToBankPacket|PutGoldBankToBankPacket]]
+[PutGoldBankToBankPacket](PutGoldBankToBankPacket)
 
-[[PutItemBankPacket|PutItemBankPacket]]
+[PutItemBankPacket](PutItemBankPacket)
 
-[[PutItemBankToBankPacket|PutItemBankToBankPacket]]
+[PutItemBankToBankPacket](PutItemBankToBankPacket)
 
-[[PutItemGuildBankPacket|PutItemGuildBankPacket]]
+[PutItemGuildBankPacket](PutItemGuildBankPacket)
 

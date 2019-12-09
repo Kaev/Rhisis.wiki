@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[Cluster|Cluster]] / [[CreatePlayerPacket|CreatePlayerPacket]]
+[Packets[(Packets) / [Cluster](Cluster) / [CreatePlayerPacket](CreatePlayerPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

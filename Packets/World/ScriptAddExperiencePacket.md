@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[ScriptAddExperiencePacket|ScriptAddExperiencePacket]]
+[Packets[(Packets) / [World](World) / [ScriptAddExperiencePacket](ScriptAddExperiencePacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

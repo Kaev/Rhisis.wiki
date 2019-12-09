@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[LocalPosFromIAPacket|LocalPosFromIAPacket]]
+[Packets[(Packets) / [World](World) / [LocalPosFromIAPacket](LocalPosFromIAPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[FocusObjectPacket|FocusObjectPacket]]
+[Packets[(Packets) / [World](World) / [FocusObjectPacket](FocusObjectPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

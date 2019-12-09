@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[JoinPacket|JoinPacket]]
+[Packets[(Packets) / [World](World) / [JoinPacket](JoinPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

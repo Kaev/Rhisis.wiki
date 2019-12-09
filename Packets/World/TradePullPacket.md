@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[TradePullPacket|TradePullPacket]]
+[Packets[(Packets) / [World](World) / [TradePullPacket](TradePullPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

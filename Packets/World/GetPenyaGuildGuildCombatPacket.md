@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[GetPenyaGuildGuildCombatPacket|GetPenyaGuildGuildCombatPacket]]
+[Packets[(Packets) / [World](World) / [GetPenyaGuildGuildCombatPacket](GetPenyaGuildGuildCombatPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

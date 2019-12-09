@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[TaskbarSkillPacket|TaskbarSkillPacket]]
+[Packets[(Packets) / [World](World) / [TaskbarSkillPacket](TaskbarSkillPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

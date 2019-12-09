@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[SetQuestPacket|SetQuestPacket]]
+[Packets[(Packets) / [World](World) / [SetQuestPacket](SetQuestPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[PartyChangeItemModePacket|PartyChangeItemModePacket]]
+[Packets[(Packets) / [World](World) / [PartyChangeItemModePacket](PartyChangeItemModePacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

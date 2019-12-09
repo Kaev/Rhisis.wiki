@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[DuelRequestPacket|DuelRequestPacket]]
+[Packets[(Packets) / [World](World) / [DuelRequestPacket](DuelRequestPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

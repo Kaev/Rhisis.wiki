@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[TagPacket|TagPacket]]
+[Packets[(Packets) / [World](World) / [TagPacket](TagPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

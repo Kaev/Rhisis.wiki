@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[Cluster|Cluster]] / [[DeletePlayerPacket|DeletePlayerPacket]]
+[Packets[(Packets) / [Cluster](Cluster) / [DeletePlayerPacket](DeletePlayerPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[SetDestPositionPacket|SetDestPositionPacket]]
+[Packets[(Packets) / [World](World) / [SetDestPositionPacket](SetDestPositionPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

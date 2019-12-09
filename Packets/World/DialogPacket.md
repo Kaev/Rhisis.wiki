@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[DialogPacket|DialogPacket]]
+[Packets[(Packets) / [World](World) / [DialogPacket](DialogPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[RangeAttackPacket|RangeAttackPacket]]
+[Packets[(Packets) / [World](World) / [RangeAttackPacket](RangeAttackPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

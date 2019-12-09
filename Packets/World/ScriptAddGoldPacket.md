@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[ScriptAddGoldPacket|ScriptAddGoldPacket]]
+[Packets[(Packets) / [World](World) / [ScriptAddGoldPacket](ScriptAddGoldPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

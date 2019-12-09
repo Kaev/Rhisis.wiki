@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[QueryGetMailItemPacket|QueryGetMailItemPacket]]
+[Packets[(Packets) / [World](World) / [QueryGetMailItemPacket](QueryGetMailItemPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

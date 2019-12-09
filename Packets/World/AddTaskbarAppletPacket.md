@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[AddTaskbarAppletPacket|AddTaskbarAppletPacket]]
+[Packets[(Packets) / [World](World) / [AddTaskbarAppletPacket](AddTaskbarAppletPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

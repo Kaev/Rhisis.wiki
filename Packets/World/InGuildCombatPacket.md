@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[InGuildCombatPacket|InGuildCombatPacket]]
+[Packets[(Packets) / [World](World) / [InGuildCombatPacket](InGuildCombatPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

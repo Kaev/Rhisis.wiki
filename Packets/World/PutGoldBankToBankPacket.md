@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[PutGoldBankToBankPacket|PutGoldBankToBankPacket]]
+[Packets[(Packets) / [World](World) / [PutGoldBankToBankPacket](PutGoldBankToBankPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

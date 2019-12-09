@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[ErrorPacket|ErrorPacket]]
+[Packets[(Packets) / [World](World) / [ErrorPacket](ErrorPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

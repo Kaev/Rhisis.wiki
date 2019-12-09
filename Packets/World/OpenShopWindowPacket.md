@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[OpenShopWindowPacket|OpenShopWindowPacket]]
+[Packets[(Packets) / [World](World) / [OpenShopWindowPacket](OpenShopWindowPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

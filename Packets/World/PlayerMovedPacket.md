@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[PlayerMovedPacket|PlayerMovedPacket]]
+[Packets[(Packets) / [World](World) / [PlayerMovedPacket](PlayerMovedPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

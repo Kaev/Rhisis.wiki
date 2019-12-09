@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[RemoveTaskbarItemPacket|RemoveTaskbarItemPacket]]
+[Packets[(Packets) / [World](World) / [RemoveTaskbarItemPacket](RemoveTaskbarItemPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

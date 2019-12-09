@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[GetItemBankPacket|GetItemBankPacket]]
+[Packets[(Packets) / [World](World) / [GetItemBankPacket](GetItemBankPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[UseSkillPacket|UseSkillPacket]]
+[Packets[(Packets) / [World](World) / [UseSkillPacket](UseSkillPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

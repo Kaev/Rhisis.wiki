@@ -1,6 +1,6 @@
-[[Packets|Packets]] / [[Login|Login]] 
+[Packets](Packets) / [Login](Login)
 ## Overview
-[[CertifyPacket|CertifyPacket]]
+[CertifyPacket](CertifyPacket)
 
-[[CloseConnectionPacket|CloseConnectionPacket]]
+[CloseConnectionPacket](CloseConnectionPacket)
 

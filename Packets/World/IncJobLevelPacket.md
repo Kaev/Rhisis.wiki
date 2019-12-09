@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[IncJobLevelPacket|IncJobLevelPacket]]
+[Packets[(Packets) / [World](World) / [IncJobLevelPacket](IncJobLevelPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

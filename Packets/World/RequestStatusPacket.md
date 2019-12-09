@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[RequestStatusPacket|RequestStatusPacket]]
+[Packets[(Packets) / [World](World) / [RequestStatusPacket](RequestStatusPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

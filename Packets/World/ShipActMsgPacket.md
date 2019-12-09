@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[ShipActMsgPacket|ShipActMsgPacket]]
+[Packets[(Packets) / [World](World) / [ShipActMsgPacket](ShipActMsgPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

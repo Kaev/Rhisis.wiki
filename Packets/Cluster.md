@@ -1,12 +1,12 @@
-[[Packets|Packets]] / [Cluster](Cluster)
+[Packets](Packets) / [Cluster](Cluster)
 ## Overview
-[[CreatePlayerPacket|CreatePlayerPacket]]
+[CreatePlayerPacket](CreatePlayerPacket)
 
-[[DeletePlayerPacket|DeletePlayerPacket]]
+[DeletePlayerPacket](DeletePlayerPacket)
 
-[[GetPlayerListPacket|GetPlayerListPacket]]
+[GetPlayerListPacket](GetPlayerListPacket)
 
-[[PreJoinPacket|PreJoinPacket]]
+[PreJoinPacket](PreJoinPacket)
 
-[[QueryTickCountPacket|QueryTickCountPacket]]
+[QueryTickCountPacket](QueryTickCountPacket)
 

@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[TextType|TextType]]
+[Packets[(Packets) / [World](World) / [TextType](TextType)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

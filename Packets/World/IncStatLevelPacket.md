@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[IncStatLevelPacket|IncStatLevelPacket]]
+[Packets[(Packets) / [World](World) / [IncStatLevelPacket](IncStatLevelPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

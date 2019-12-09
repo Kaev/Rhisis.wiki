@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[SetTargetPacket|SetTargetPacket]]
+[Packets[(Packets) / [World](World) / [SetTargetPacket](SetTargetPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

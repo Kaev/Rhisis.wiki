@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[RemoveItemLevelDownPacket|RemoveItemLevelDownPacket]]
+[Packets[(Packets) / [World](World) / [RemoveItemLevelDownPacket](RemoveItemLevelDownPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

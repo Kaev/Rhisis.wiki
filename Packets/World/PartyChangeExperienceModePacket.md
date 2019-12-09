@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[PartyChangeExperienceModePacket|PartyChangeExperienceModePacket]]
+[Packets[(Packets) / [World](World) / [PartyChangeExperienceModePacket](PartyChangeExperienceModePacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---

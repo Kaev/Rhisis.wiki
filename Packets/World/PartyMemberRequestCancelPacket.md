@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [[World|World]] / [[PartyMemberRequestCancelPacket|PartyMemberRequestCancelPacket]]
+[Packets[(Packets) / [World](World) / [PartyMemberRequestCancelPacket](PartyMemberRequestCancelPacket)
 ## Packet Structure
 Type | Name | Summary
 --- | --- | ---
