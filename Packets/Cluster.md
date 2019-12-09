@@ -1,4 +1,4 @@
-[[Packets|Packets]] / [Cluster](Test)
+[[Packets|Packets]] / [Cluster](Cluster)
 ## Overview
 [[CreatePlayerPacket|CreatePlayerPacket]]
 
